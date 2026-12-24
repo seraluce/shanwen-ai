@@ -1,7 +1,11 @@
-name = "r2-custom-errors"
-main = "src/index.js"
-compatibility_date = "2024-12-01"
-
-[[r2_buckets]]
-binding = "BUCKET"
-bucket_name = "shanwen"
+{
+  "name": "r2-custom-errors",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
