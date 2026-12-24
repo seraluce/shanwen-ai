@@ -1,0 +1,8 @@
+name = "shanwen-ai"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# 如需自定义路由，取消注释并修改
+# routes = [
+#   { pattern = "example.com/*", zone_name = "example.com" }
+# ]
