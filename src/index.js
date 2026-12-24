@@ -29,22 +29,15 @@ export default {
 };
 
 function forbiddenPage() {
-  const html = `<!doctype html>
+  const html = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <title>403 Forbidden</title>
-<style>
-  body{font-family:system-ui,sans-serif;margin:40px;color:#333}
-  h1{font-size:24px;font-weight:normal;margin:0 0 8px}
-  hr{border:none;border-top:1px solid #ccc;margin:16px 0}
-  p{font-size:16px;color:#666}
-</style>
 </head>
 <body>
-  <h1>403 Forbidden</h1>
-  <hr>
-  <p>禁止访问该目录</p>
+  <center><h1>403 Forbidden</h1></center>
+  <hr><center>禁止访问该目录</center>
 </body>
 </html>`;
 
@@ -55,22 +48,15 @@ function forbiddenPage() {
 }
 
 function notFoundPage() {
-  const html = `<!doctype html>
+  const html = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <title>404 Not Found</title>
-<style>
-  body{font-family:system-ui,sans-serif;margin:40px;color:#333}
-  h1{font-size:24px;font-weight:normal;margin:0 0 8px}
-  hr{border:none;border-top:1px solid #ccc;margin:16px 0}
-  p{font-size:16px;color:#666}
-</style>
 </head>
 <body>
-  <h1>404 Not Found</h1>
-  <hr>
-  <p>文件不存在</p>
+  <center><h1>404 Not Found</h1></center>
+  <hr><center>文件不存在</center>
 </body>
 </html>`;
 
