@@ -6,3 +6,10 @@ compatibility_date = "2024-12-01"
 # routes = [
 #   { pattern = "example.com/*", zone_name = "example.com" }
 # ]
+[observability.logs]
+enabled = false
+invocation_logs = true
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "shanwen"
