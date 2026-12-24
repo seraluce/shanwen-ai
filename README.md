@@ -44,6 +44,7 @@
 
 ## 静态资源
 
+
 静态资源托管于 `static.shanwenai.com`：
 
 ```text
