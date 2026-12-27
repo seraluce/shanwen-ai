@@ -2,21 +2,26 @@ name = "shanwen-static"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 
+# ---------- R2 ----------
 [[r2_buckets]]
 binding = "BUCKET"
 bucket_name = "shanwen"
+# preview_bucket_name = "shanwen-dev"   # 本地开发可用独立 bucket
 
+# ---------- Cloudflare Images ----------
 [images]
 binding = "IMAGES"
 
+# ---------- Observability ----------
+# 顶层 enabled 建议与实际需求一致，避免父子冲突
 [observability]
-enabled = false
-head_sampling_rate = 1
-redact_query_string = false
+enabled = true                    # 开启总开关（或改成 false 全部关闭）
+redact_query_string = false       # 是否脱敏 URL 中的 query string
+head_sampling_rate = 1            # 默认采样率，可被下面覆盖
 
 [observability.logs]
 enabled = true
-head_sampling_rate = 1
+head_sampling_rate = 1            # 开发环境可保持 1，生产建议 0.1～0.3
 invocation_logs = true
 persist = true
 
