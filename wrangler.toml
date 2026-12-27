@@ -9,8 +9,8 @@ bucket_name = "shanwen"
 # preview_bucket_name = "shanwen-dev"   # 本地开发可用独立 bucket
 
 # ---------- Cloudflare Images ----------
-[images]
-binding = "IMAGES"
+# [images]
+# binding = "IMAGES"
 
 # ---------- Observability ----------
 # 顶层 enabled 建议与实际需求一致，避免父子冲突
